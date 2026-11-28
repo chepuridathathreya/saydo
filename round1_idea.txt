@@ -1,0 +1,32 @@
+ROUND 1 IDEA: A TELUGU VOICE TO-DO AND REMINDER APP
+
+ONE-LINER
+Our app is a Telugu voice to-do and reminder app. You say what you need to remember in your own language, and the app saves it and reminds you at the right time.
+
+SHORT VERSION
+Many people in India forget things not because they don't care, but because the tools they have don't speak their language. With our app, anyone can say "రేపు ఉదయం 8కి మందులు వేసుకోవాలి" and it turns into a reminder with the task, the day and the time. There is no typing, no English keyboard, and nothing to learn.
+
+THE PROBLEM
+Most to-do and reminder apps assume that you can type, in English, and set a time through menus. For many people, especially older people and people who are more comfortable speaking Telugu than typing it, that is a real barrier. Reminders end up stored only in someone's head, and things like medicines, bills and appointments get missed. This is common in many Indian families, including in Andhra Pradesh, where people have a lot to remember and no simple tool that works in their own language.
+
+THE IDEA
+A voice-first reminder app in Telugu.
+1. The user taps once and speaks naturally, for example: "ఎల్లుండి సాయంత్రం బ్యాంకుకి వెళ్ళాలి".
+2. The app converts the Telugu speech to text and picks out the task, the date and the time.
+3. It shows the user what it understood, and the user confirms or corrects it by voice.
+4. At the right time, the app reminds the user, and the reminder can be read aloud.
+
+WHO IT IS FOR
+People in Andhra Pradesh and Telangana who find typing hard or slow: elders, people with limited literacy or low vision, and busy family members. The same approach can be extended to other Indian languages later.
+
+WHY VOICE, AND WHY NOW
+Speaking is the natural way to give instructions, and it needs no training. Speech recognition for Indian languages has improved enough to build on. We have already worked with open Telugu speech models in an earlier project, so we know where they work well and where they struggle, such as English words inside Telugu sentences, names, and noisy rooms. We plan around those limits instead of ignoring them.
+
+HOW WE WOULD BUILD IT
+We start with a web app so it runs on any device that has a browser, and then turn it into a mobile app. Speech-to-text comes first, using in-browser speech recognition, with an open Telugu Whisper model as a more accurate fallback. A simple parsing step then pulls out the task, the date and the time. Confirming by voice before saving keeps recognition mistakes from turning into missed reminders.
+
+IMPACT
+Fewer missed medicines, bills and appointments, and an app that works for people who are usually left out because the tools don't speak their language.
+
+WHAT SUCCESS LOOKS LIKE
+A user can set a reminder in under 10 seconds, by voice, without typing. We would measure how often the app understands the task, the date and the time correctly, and how often a person has to correct it.

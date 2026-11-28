@@ -1,0 +1,9 @@
+node_modules/
+dist/
+models/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.env
+.env.local

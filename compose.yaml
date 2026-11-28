@@ -1,0 +1,15 @@
+services:
+  saydo:
+    build: .
+    ports:
+      - "4173:4173"
+    environment:
+      SAYDO_LOCAL_PYTHON: /opt/venv/bin/python
+      SAYDO_LOCAL_MODEL: /app/models/whisper-small
+      SAYDO_LOCAL_TELUGU_MODEL: /app/models/telugu-small
+      SAYDO_LLM_KEY: ${SAYDO_LLM_KEY:-}
+      SAYDO_LLM_URL: ${SAYDO_LLM_URL:-}
+      SAYDO_LLM_MODEL: ${SAYDO_LLM_MODEL:-gpt-4o-mini}
+      SAYDO_WHISPER_URL: ${SAYDO_WHISPER_URL:-}
+      SAYDO_WHISPER_MODEL: ${SAYDO_WHISPER_MODEL:-whisper-1}
+      SAYDO_WHISPER_KEY: ${SAYDO_WHISPER_KEY:-}
