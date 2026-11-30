@@ -2,6 +2,8 @@
 
 SayDo is a Telugu-first voice reminder prototype for Scaler’s Everyday access track. It uses React, Vite, the Web Speech API, an optional server-side LLM command parser, localStorage, and browser notifications.
 
+> 🎙️ Most of the prompts used to build SayDo were spoken, not typed, using [Wispr Flow](https://wisprflow.ai) Pro.
+
 ## Run with Docker Compose (recommended)
 
 No `.env` file or API keys are required. Running Docker Compose builds the app, installs `faster-whisper` and `ffmpeg`, downloads the local Whisper models into the image (`ukta-app/whisper-telugu-ct2` for Telugu and `Systran/faster-whisper-small` for English/Hindi/Tamil), and starts SayDo:
